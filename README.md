@@ -1,2 +1,11 @@
-# Simple-Python-Calculator
-A simple Python calculator that performs addition, subtraction, multiplication, and division using functions and a dictionary-based operation mapping. Supports continuous calculations with stored results or starting fresh. Great for beginners learning loops, functions, and user input.
+# Python Simple Calculator
+
+A basic Python program that performs addition, subtraction, multiplication, and division using functions.  
+Supports continuous calculations with previous results or starting fresh.
+
+## How to Run
+1. Save the file as `calculator.py`
+2. Run:
+   ```bash
+   python calculator.py
+
