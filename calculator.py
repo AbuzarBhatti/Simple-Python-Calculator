@@ -26,7 +26,8 @@ while should_continue == True:
     
     while should_continue == True:
     
-        print('+\n-\n*\n/\n')
+        for symbol in operations:
+            print(symbol)
         chosen_operation = input('Pick an operation : ')
         second_number = float(input("What's the next number? "))
         
